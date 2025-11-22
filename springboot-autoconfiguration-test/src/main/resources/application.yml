@@ -1,0 +1,13 @@
+spring:
+  servlet:
+    #最大本地上传文件大小
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 100MB
+
+aliyun:
+  oss:
+    endpoint: https://oss-cn-beijing.aliyuncs.com
+    accessKeyId:
+    accessKeySecret:
+    bucketName: epsirc
